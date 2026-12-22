@@ -1,0 +1,494 @@
+{
+  "slug": "toric-mirror-symmetry",
+  "title": "Mirror symmetry for toric varieties",
+  "number": "Math 614",
+  "term": "Spring 2026",
+  "institution": "University of Southern California",
+  "institution_short": "USC",
+  "meta_description": "Math 614: Mirror symmetry for toric varieties, taught by Peter Haine at USC in Spring 2026. Course information, lecture notes, and references.",
+  "description": [
+    "Let $X$ be an $n$-dimensional smooth projective toric variety over the complex numbers. In the 90s, Morelli [M] showed that there is an injective homomorphism from the Grothendieck group of torus-equivariant vector bundles on $X$ into constructible functions $\\mathbf{R}^n \\to \\mathbf{Z}$. Moreover, Morelli explicitly identified the image of this map. Around 2010, Fang–Liu–Treumann–Zaslow [FLTZ] proved the natural categorification of this: they provided a fully faithful embedding of torus-equivariant quasicoherent sheaves on $X$ into constructible sheaves on $\\mathbf{R}^n$. Moreover, they explicitly identified the essential image of their embedding in terms of a microsupport condition.",
+    "The goal of this course is to explain a proof of the Fang–Liu–Treumann–Zaslow theorem, but we will prove the result over the sphere spectrum. We'll use the path to this theorem as an opportunity to introduce a number of tools, starting with toric varieties and derived/spectral algebraic geometry, then moving on to tools more specific to the proof. Our exposition will follow a recent paper of Bai and Hu [BH]. In particular, we plan to explain how to deduce a nonequivariant version of the theorem (originally proved by Kuwagaki) from the equivariant one."
+  ],
+  "prerequisites": [],
+  "shortcuts": [
+    {
+      "label": "Typed notes · Overleaf",
+      "url": "https://www.overleaf.com/read/kpkwrssmtzrm#f9bb46"
+    },
+    {
+      "label": "Lecture schedule",
+      "url": "#lectures"
+    },
+    {
+      "label": "Course repository",
+      "url": "https://github.com/peterjhaine/math_614-spring_2026"
+    }
+  ],
+  "details": [
+    {
+      "label": "Instructor",
+      "value": "Peter Haine",
+      "url": "https://peterjhaine.github.io/"
+    },
+    {
+      "label": "Email",
+      "value": "phaine@usc.edu",
+      "url": "mailto:phaine@usc.edu"
+    },
+    {
+      "label": "Lectures",
+      "value": "12:00pm–1:20pm on Mondays and Wednesdays",
+      "note": "Occasionally a Friday may replace some lectures"
+    },
+    {
+      "label": "Classroom",
+      "value": "KAP 427"
+    },
+    {
+      "label": "Office",
+      "value": "KAP 248C"
+    },
+    {
+      "label": "Office hours",
+      "value": "Wednesdays at 2:00pm in KAP 248C",
+      "note": "though we can adjust to a different time if this is inconvenient for people"
+    }
+  ],
+  "announcements": [],
+  "lecture_intro": "The topics of the lectures that haven't yet been given are tentative.",
+  "lectures": [
+    {
+      "iso_date": "2026-01-12",
+      "title": "Overview",
+      "reading": "[BH, [§1](https://arxiv.org/pdf/2501.06649#section.1)]",
+      "scribe": "Peter",
+      "recording_url": "https://youtu.be/Vln_P_1s9Fo",
+      "break": false
+    },
+    {
+      "iso_date": "2026-01-14",
+      "title": "Toric geometry I: Monoid algebras & cones",
+      "reading": "[F, Chapter 1]",
+      "scribe": "Peter",
+      "recording_url": "https://youtu.be/MfMJuqZ23XA",
+      "break": false
+    },
+    {
+      "iso_date": "2026-01-19",
+      "title": "**MLK Day** No Lecture",
+      "reading": "",
+      "scribe": "",
+      "recording_url": "",
+      "break": true
+    },
+    {
+      "iso_date": "2026-01-21",
+      "title": "Toric geometry II: Fans & toric schemes",
+      "reading": "[F, Chapter 1]",
+      "scribe": "Baran",
+      "recording_url": "https://youtu.be/70ivBuZpZUs",
+      "break": false
+    },
+    {
+      "iso_date": "2026-01-26",
+      "title": "Toric geometry III: Results from convex geometry",
+      "reading": "[F, Chapter 1]",
+      "scribe": "Jiayi",
+      "recording_url": "https://youtu.be/lZkx98dk_NM",
+      "break": false
+    },
+    {
+      "iso_date": "2026-01-28",
+      "title": "Toric geometry IV: Functoriality & smoothness",
+      "reading": "[F, §2.1]",
+      "scribe": "Michael",
+      "recording_url": "https://youtu.be/S2f9Zr6V-oo",
+      "break": false
+    },
+    {
+      "iso_date": "2026-02-02",
+      "title": "Toric geometry V: Properness & polytopes",
+      "reading": "[F, §§1.5, 2.4]",
+      "scribe": "Yahya",
+      "recording_url": "https://youtu.be/MO99ZampdQA",
+      "break": false
+    },
+    {
+      "iso_date": "2026-02-04",
+      "title": "Toric geometry VI: Torus-equivariant divisors & polytopes",
+      "reading": "[F, §3.4]",
+      "scribe": "Yash",
+      "recording_url": "https://youtu.be/ibrvIcWAogo",
+      "break": false
+    },
+    {
+      "iso_date": "2026-02-09",
+      "title": "**No Lecture**",
+      "reading": "",
+      "scribe": "",
+      "recording_url": "",
+      "break": true
+    },
+    {
+      "iso_date": "2026-02-11",
+      "title": "Introduction to ∞-categories I",
+      "reading": "[C, Chapter 1]",
+      "scribe": "Yijie",
+      "recording_url": "https://youtu.be/mSTgGZuNNW8",
+      "break": false
+    },
+    {
+      "iso_date": "2026-02-16",
+      "title": "**Presidents' Day** No Lecture",
+      "reading": "",
+      "scribe": "",
+      "recording_url": "",
+      "break": true
+    },
+    {
+      "iso_date": "2026-02-18",
+      "title": "Introduction to ∞-categories II",
+      "reading": "[C, Chapter 1]",
+      "scribe": "Baran",
+      "recording_url": "https://youtu.be/iAT_rQZ6GHg",
+      "break": false
+    },
+    {
+      "iso_date": "2026-02-23",
+      "title": "More on higher categories and (commutative) monoids",
+      "reading": "[C, Chapter 4]",
+      "scribe": "Jiayi",
+      "recording_url": "https://youtu.be/jMFlpmDazZg",
+      "break": false
+    },
+    {
+      "iso_date": "2026-02-25",
+      "title": "Spectra I",
+      "reading": "[C, Chapter 3]",
+      "scribe": "Michael",
+      "recording_url": "https://youtu.be/tcZ4L0TwKeQ",
+      "break": false
+    },
+    {
+      "iso_date": "2026-03-04",
+      "title": "Spectra II",
+      "reading": "[C, Chapter 3]",
+      "scribe": "Yahya",
+      "recording_url": "https://youtu.be/tbjHwgT0nhQ",
+      "break": false
+    },
+    {
+      "iso_date": "2026-03-06",
+      "title": "Spectra III/Review of the functor of points",
+      "reading": "[C, §§16.2–16.3; H, §§2.7 & 7.1]",
+      "scribe": "Yash",
+      "recording_url": "https://youtu.be/QtdX0pZdpFA",
+      "break": false
+    },
+    {
+      "iso_date": "2026-03-09",
+      "title": "More on the functor of points",
+      "reading": "[H, §4]",
+      "scribe": "Yijie",
+      "recording_url": "https://youtu.be/L1azQ64I5vs",
+      "break": false
+    },
+    {
+      "iso_date": "2026-03-11",
+      "title": "Spectral algebraic geometry I",
+      "reading": "[C, §5.1]",
+      "scribe": "Baran",
+      "recording_url": "https://youtu.be/v5FIxrDYN_o",
+      "break": false
+    },
+    {
+      "iso_date": "2026-03-13",
+      "title": "Spectral algebraic geometry II",
+      "reading": "[HTT, [§6.5.4](https://www.math.ias.edu/~lurie/papers/HTT.pdf#subsection.6.5.4)]",
+      "scribe": "Jiayi",
+      "recording_url": "https://youtu.be/hby9xqlOMe0",
+      "break": false
+    },
+    {
+      "iso_date": "2026-03-16",
+      "title": "**Spring Break** No Lecture",
+      "reading": "",
+      "scribe": "",
+      "recording_url": "",
+      "break": true
+    },
+    {
+      "iso_date": "2026-03-18",
+      "title": "**Spring Break** No Lecture",
+      "reading": "",
+      "scribe": "",
+      "recording_url": "",
+      "break": true
+    },
+    {
+      "iso_date": "2026-03-23",
+      "title": "Starting the proof of toric mirror symmetry",
+      "reading": "[BH, §§[1.2](https://arxiv.org/pdf/2501.06649#subsection.1.2) & [2](https://arxiv.org/pdf/2501.06649#section.2)], and for idempotent algebras see [CSY, [§5.1](https://arxiv.org/pdf/2007.13089#subsection.5.1); HA, [§4.8.2](https://www.math.ias.edu/~lurie/papers/HA.pdf#subsection.4.8.2)]",
+      "scribe": "Michael",
+      "recording_url": "https://youtu.be/68bQHOEq3O0",
+      "break": false
+    },
+    {
+      "iso_date": "2026-03-25",
+      "title": "Quasicoherent sheaves on affine toric stacks I",
+      "reading": "[BH, [§3](https://arxiv.org/pdf/2501.06649#section.3)]",
+      "scribe": "Yahya",
+      "recording_url": "https://youtu.be/CZ63xk6luy0",
+      "break": false
+    },
+    {
+      "iso_date": "2026-03-30",
+      "title": "Quasicoherent sheaves on affine toric stacks II",
+      "reading": "[BH, [§3](https://arxiv.org/pdf/2501.06649#section.3)], split simplicial objects [Kerodon, [Tag 04S6](https://kerodon.net/tag/04S6)], (co)monadic descent [HA, [§4.7.5](https://www.math.ias.edu/~lurie/papers/HA.pdf#subsection.4.7.5)]",
+      "scribe": "Yash",
+      "recording_url": "https://youtu.be/pVBzlK-NWOk",
+      "break": false
+    },
+    {
+      "iso_date": "2026-04-01",
+      "title": "Quasicoherent sheaves on affine toric stacks III",
+      "reading": "[BH, [§3.3](https://arxiv.org/pdf/2501.06649#subsection.3.3)], monads [HA; [§4.7](https://www.math.ias.edu/~lurie/papers/HA.pdf#section.4.7); R, [Chapter 5](https://emilyriehl.github.io/files/context.pdf#chapter.5)]",
+      "scribe": "Yijie",
+      "recording_url": "https://youtu.be/dmvmiDMSzVQ",
+      "break": false
+    },
+    {
+      "iso_date": "2026-04-08",
+      "title": "Presentability & the six functors",
+      "reading": "[Kerodon, [Tag 04KE](https://kerodon.net/tag/04KE)]",
+      "scribe": "Baran",
+      "recording_url": "https://youtu.be/aCQ59eD5j9c",
+      "break": false
+    },
+    {
+      "iso_date": "2026-04-10",
+      "title": "The six functors & convolution products",
+      "reading": "six functors [HM; V], convolution products [BH, [§4.1](https://arxiv.org/pdf/2501.06649#subsection.4.1)]",
+      "scribe": "Jiayi",
+      "recording_url": "https://youtu.be/DxH2mI3SmsE",
+      "break": false
+    },
+    {
+      "iso_date": "2026-04-13",
+      "title": "From the combinatorial model to constructible sheaves",
+      "reading": "[BH, §§[4.1](https://arxiv.org/pdf/2501.06649#subsection.4.1)–[4.3](https://arxiv.org/pdf/2501.06649#subsection.4.3)], recognition criterion for locally constant sheaves [[HPT1](https://arxiv.org/abs/2010.06473)]",
+      "scribe": "Michael",
+      "recording_url": "https://youtu.be/Li8EP0Sdv5A",
+      "break": false
+    },
+    {
+      "iso_date": "2026-04-15",
+      "title": "Descent for idempotent algebras",
+      "reading": "idempotent algebras [[C-AdRC8](https://www.ihes.fr/~dustin/files/AlgebraicDeRham/Lec8.pdf)], [BH, [§4.5](https://arxiv.org/pdf/2501.06649#subsection.4.5)]",
+      "scribe": "Yahya",
+      "recording_url": "https://youtu.be/MZ8WnH0zu2M",
+      "break": false
+    },
+    {
+      "iso_date": "2026-04-20",
+      "title": "Towards full faithfulness of $\\kappa_{\\Sigma}$",
+      "reading": "[BH, [§4.5](https://arxiv.org/pdf/2501.06649#subsection.4.5)], limits of fully faithful functors [HSR, [Proposition 2.1](https://arxiv.org/pdf/2503.03916#equation.2.1)]",
+      "scribe": "Yash",
+      "recording_url": "https://youtu.be/MIn7xseIPJw",
+      "break": false
+    },
+    {
+      "iso_date": "2026-04-22",
+      "title": "Compact generators for spectral presheaves & the FLTZ stratification",
+      "reading": "compact generators for spectral presheaves [Rot, [§2.2](https://www.math.ias.edu/~lurie/papers/Waldhaus.pdf#page=9)], the FLTZ stratification [BH, [§4.4](https://arxiv.org/pdf/2501.06649#subsection.4.4)]",
+      "scribe": "Yijie",
+      "recording_url": "https://youtu.be/weyovOuR4Bc",
+      "break": false
+    },
+    {
+      "iso_date": "2026-04-27",
+      "title": "Exodromy & finishing the proof that $\\kappa_{\\Sigma}$ is fully faithful",
+      "reading": "[BH, [§4.4](https://arxiv.org/pdf/2501.06649#subsection.4.4)], baby case of exodromy [CJ, [Theorem 3.4](https://arxiv.org/pdf/2108.01924#theorem.3.4)], exodromy in general [[HPT2](https://arxiv.org/abs/2401.12825)]",
+      "scribe": "Michael",
+      "recording_url": "https://youtu.be/aHzylRZBLIw",
+      "break": false
+    },
+    {
+      "iso_date": "2026-04-29",
+      "title": "Statement of the microlocal characterization of the image of $\\kappa_{\\Sigma}$",
+      "reading": "[BH, [§5](https://arxiv.org/pdf/2501.06649#section.5)], microsupport [KS]",
+      "scribe": "Baran/Yijie",
+      "recording_url": "https://youtu.be/ZMbDf1mqWOI",
+      "break": false
+    },
+    {
+      "iso_date": "2026-05-04",
+      "title": "Sketch of the microlocal characterization of the image of $\\kappa_{\\Sigma}$",
+      "reading": "[BH, §§[5.2](https://arxiv.org/pdf/2501.06649#subsection.5.2)–[5.3](https://arxiv.org/pdf/2501.06649#subsection.5.3)], orthogonal complements of subcategories [SAG, [§7.2.1](https://www.math.ias.edu/~lurie/papers/SAG-rootfile.pdf#subsection.7.2.1)]",
+      "scribe": "Baran/Yijie",
+      "recording_url": "https://youtu.be/ScBPwwI8AC4",
+      "break": false
+    },
+    {
+      "iso_date": "2026-05-08",
+      "title": "De-equivariantization",
+      "reading": "[BH, [§6.1](https://arxiv.org/pdf/2501.06649#subsection.6.1)], perfect stacks [[BZFN](https://arxiv.org/abs/0805.0157); SAG, §§[9.4.3](https://www.math.ias.edu/~lurie/papers/SAG-rootfile.pdf#subsection.9.4.3)–[9.4.4](https://www.math.ias.edu/~lurie/papers/SAG-rootfile.pdf#subsection.9.4.4)]",
+      "scribe": "TBD",
+      "recording_url": "https://youtu.be/XTNZ2OdFe1M",
+      "break": false
+    }
+  ],
+  "resources": [
+    {
+      "code": "BH",
+      "citation": "Q. Bai and Y. Hu, _Toric mirror symmetry for homotopy theorists_, Jan. 2025, [arXiv:2501.06649](https://arxiv.org/abs/2501.06649)."
+    },
+    {
+      "code": "C-AdRC8",
+      "citation": "D. Clausen, _Lecture 8: Derived quasi-coherent sheaves_, Lecture notes for _Algebraic de Rham cohomology_, available at [ihes.fr/~dustin/files/AlgebraicDeRham/Lec8.pdf](https://www.ihes.fr/~dustin/files/AlgebraicDeRham/Lec8.pdf)."
+    },
+    {
+      "code": "C",
+      "citation": "B. Cnossen, _Stable homotopy theory and higher algebra_, Book in progress, available at [sites.google.com/view/bastiaan-cnossen/home](https://sites.google.com/view/bastiaan-cnossen/home)."
+    },
+    {
+      "code": "CJ",
+      "citation": "D. Clausen and M. Ø. Jansen, _The reductive Borel–Serre compactification as a model for unstable algebraic_ $\\mathrm{K}$_-theory_, Selecta Math. (N.S.), vol. 30, no. 1, Paper No. 10, 93, 2024. DOI: [10.1007/s00029-023-00900-8](https://doi.org/10.1007/s00029-023-00900-8), [arXiv:2108.01924](https://arxiv.org/abs/2108.01924)."
+    },
+    {
+      "code": "CSY",
+      "citation": "S. Carmeli, T. M. Schlank, and L. Yanovski, _Ambidexterity and height_, Adv. Math., vol. 385, Paper No. 107763, 90, 2021. DOI: [10.1016/j.aim.2021.107763](https://doi.org/10.1016/j.aim.2021.107763), [arXiv:2007.13089](https://arxiv.org/abs/2007.13089)."
+    },
+    {
+      "code": "BZFN",
+      "citation": "D. Ben-Zvi, J. Francis, and D. Nadler, _Integral transforms and Drinfeld centers in derived algebraic geometry_, J. Amer. Math. Soc., vol.23, no.4, pp.909–966, 2010. DOI: [10.1090/S0894-0347-10-00669-7](https://doi.org/10.1090/S0894-0347-10-00669-7), [arXiv:0805.0157](https://arxiv.org/abs/0805.0157)."
+    },
+    {
+      "code": "F",
+      "citation": "W. Fulton, _Introduction to toric varieties_, Annals of Mathematics Studies. Princeton University Press, Princeton, NJ, 1993, vol. 131, pp. xii+157, ISBN: 0-691-00049-2. DOI: [10.1515/9781400882526](https://doi.org/10.1515/9781400882526), The William H. Roever Lectures in Geometry."
+    },
+    {
+      "code": "FLTZ",
+      "citation": "B. Fang, C.-C. M. Liu, D. Treumann, and E. Zaslow, _A categorification of Morelli's theorem_, Invent. Math., vol. 186, no.1, pp.79–114, 2011. DOI: [10.1007/s00222-011-0315-x](https://doi.org/10.1007/s00222-011-0315-x), [arXiv:1007.0053](https://arxiv.org/abs/1007.0053)."
+    },
+    {
+      "code": "H",
+      "citation": "M. Hoyois, _Algebraic geometry_, Lecture notes, available at [hoyois.app.uni-regensburg.de/WS26/alggeo1/script.pdf](https://hoyois.app.uni-regensburg.de/WS26/alggeo1/script.pdf)."
+    },
+    {
+      "code": "HA",
+      "citation": "J. Lurie, _Higher algebra_, Sep. 2017. Available at [math.ias.edu/~lurie/papers/HA.pdf](https://www.math.ias.edu/~lurie/papers/HA.pdf)."
+    },
+    {
+      "code": "HM",
+      "citation": "C. Heyer and L. Mann, $6$_-functor formalisms and smooth representations_, Oct. 2024, [arXiv:2410.13038](https://arxiv.org/abs/2410.13038)."
+    },
+    {
+      "code": "HPT1",
+      "citation": "P. J. Haine, M. Porta, and J.-B. Teyssier, _The homotopy-invariance of constructible sheaves_, Homology Homotopy Appl., vol.25, no.2, pp. 97–128, 2023. DOI: [10.4310/hha.2023.v25.n2.a6](https://doi.org/10.4310/hha.2023.v25.n2.a6), [arXiv:2010.06473](https://arxiv.org/abs/2010.06473)."
+    },
+    {
+      "code": "HPT2",
+      "citation": "P. J. Haine, M. Porta, and J.-B. Teyssier, _Exodromy beyond conicality_, Jan. 2024, [arXiv:2401.12825](https://arxiv.org/abs/2401.12825)."
+    },
+    {
+      "code": "HSR",
+      "citation": "P. J. Haine, J. Steinebrunner, and M. Ramzi, _Fully faithful functors and pushouts of ∞-categories_, Mar. 2025, [arXiv:2503.03916](https://arxiv.org/abs/2503.03916)."
+    },
+    {
+      "code": "HTT",
+      "citation": "J. Lurie, _Higher topos theory_, Annals of Mathematics Studies. Princeton, NJ: Princeton University Press, 2009, vol. 170, pp. xviii+925, ISBN:978-0-691-14049-0;0-691-14049-9. Available at [math.ias.edu/~lurie/papers/HTT.pdf](https://www.math.ias.edu/~lurie/papers/HTT.pdf)."
+    },
+    {
+      "code": "K",
+      "citation": "T. Kuwagaki, _The nonequivariant coherent-constructible correspondence for toric stacks_, Duke Math. J., vol. 169, no. 11, pp. 2125–2197, 2020. DOI: [10.1215/00127094-2020-0011](https://doi.org/10.1215/00127094-2020-0011), [arXiv:1610.03214](https://arxiv.org/abs/1610.03214)."
+    },
+    {
+      "code": "Kerodon",
+      "citation": "J. Lurie, _Kerodon_, [kerodon.net](https://kerodon.net/)."
+    },
+    {
+      "code": "KS",
+      "citation": "M. Kashiwara and P. Schapira, _Sheaves on manifolds_, Grundlehren der mathematischen Wissenschaften. Springer-Verlag, Berlin, 1994, vol.292, pp.x+512, ISBN: [3-540-51861-4](https://link.springer.com/book/10.1007/978-3-662-02661-8), With a chapter in French by Christian Houzel, Corrected reprint of the 1990 original."
+    },
+    {
+      "code": "M",
+      "citation": "R. Morelli, _The_ $\\mathrm{K}$_-theory of a toric variety_, Adv. Math., vol. 100, no. 2, pp. 154–182, 1993. DOI: [10.1006/aima.1993.1032](https://doi.org/10.1006/aima.1993.1032)."
+    },
+    {
+      "code": "R",
+      "citation": "E. Riehl, _Category theory in context_, Aurora Dover Modern Math Originals. Dover Publications, Inc., Mineola, NY, 2016, pp.xvii+240, ISBN: 978-0-486-80903-8;0-486-80903-X, Available at [emilyriehl.github.io/files/context.pdf](https://emilyriehl.github.io/files/context.pdf)."
+    },
+    {
+      "code": "Rot",
+      "citation": "J. Lurie, _Rotation invariance in algebraic_ $\\mathrm{K}$_-theory_, Sep. 2015. Available at [math.ias.edu/~lurie/papers/Waldhaus.pdf](https://www.math.ias.edu/~lurie/papers/Waldhaus.pdf)."
+    },
+    {
+      "code": "SAG",
+      "citation": "J. Lurie, _Spectral algebraic geometry_, Feb. 2018. Available at [math.ias.edu/~lurie/papers/SAG-rootfile.pdf](https://www.math.ias.edu/~lurie/papers/SAG-rootfile.pdf)."
+    },
+    {
+      "code": "V",
+      "citation": "M. Volpe, _The six operations in topology_, J. Topol., vol. 18, no. 4, Paper No. e70050, 69 pp., 2025. DOI: [10.1112/topo.70050](https://doi.org/10.1112/topo.70050), [arXiv:2110.10212](https://arxiv.org/abs/2110.10212)."
+    }
+  ],
+  "sections": [],
+  "topics": [
+    "Toric geometry",
+    "How to work with ∞-categories",
+    "Spectra and spectral algebraic geometry",
+    "Constructible sheaves",
+    "The six functor formalism on topological spaces",
+    "Toric mirror symmetry"
+  ],
+  "assignments_markdown": "### Lecture notes\nShortly after every lecture, [above](#lectures) I will post detailed handwritten notes for the lecture. The only work for this course will be to type up these notes in a class Overleaf/Git Repo. I'll likely edit them a bit after you type them.\n\nI'll type the notes for the first two lectures. \nIn the first week, we'll create a rotating schedule for typing up the notes. \nHere are the basic expectations:\n+ You should finish typing the lecture notes by the lecture one week later.\n  (So if you're typing up notes for Wednesday, 1/21, you should do so by Wednesday 1/28).\n+ You should do a nice job of typing the notes, formatting them in a style consistent with the previous notes (using the first two lectures as an example), checking for typos, filling small gaps, and adding references when it makes sense.\n+ Please try to format the LaTeX code nicely.\n  This makes editing easier.\n\n[Below](#note-guidelines) you can find detailed guidelines for typing up the notes.\n\n### Grading scheme\n100% typing up lecture notes.",
+  "lecture_links": [
+    {
+      "label": "Typed notes · Overleaf",
+      "url": "https://www.overleaf.com/read/kpkwrssmtzrm#f9bb46"
+    },
+    {
+      "label": "Typed notes · GitHub",
+      "url": "https://github.com/peterjhaine/toric_mirror_symmetry_notes",
+      "note": "Ask for repository access"
+    },
+    {
+      "label": "Online lectures · Zoom",
+      "url": "https://usc.zoom.us/j/98589530508?pwd=hVHu7e5haipMekaYUBw4OSD4SLEsRC.1"
+    }
+  ],
+  "scribe_rotation": "Order that we'll cycle through for typing the notes (after the first two lectures): Baran, Jiayi, Michael, Yahya, Yash, Yijie.",
+  "guidelines_markdown": "Before your first time typing up notes, start by looking over the notes from Lectures 1 & 2 along with their LaTeX code.\nUse both the writing style and code as models for how to type the notes for the lectures you're assigned. \nIf you have any questions, math-related, LaTeX-related, or otherwise, please ask!\n\n### General LaTeX guidelines\nThe goal is to format the code nicely and use the convenient hyperlinking that LaTeX provides.\n+ Please write every sentence as a separate line of code.\n  This makes things much easier to edit in the future.\n+ Please use indentations when using environments.\n+ Make reasonable labels for theorems, equations, etc. that you refer back to, using underscores to separate words. For example, `prop:compatibility_with_Fourier_transform`.\n\nBelow is a good example demonstrating the previous three points:\n```\n\\begin{theorem}[(Fourier transform)]\\label{thm:Fourier_transform}\n  Let $ n \\geq 1 $ be an integer.\n  There is an equivalence of \\categories\n  \\begin{equation*}\n    \\begin{tikzcd}[sep=3em]\n      \\FT \\colon \\QCoh(\\Bup((\\GGm)^{\\cross n})) \\arrow[r, \"\\sim\"{yshift=-0.25em}] & \\Sh(\\ZZ^n;\\Sp) = \\Fun(\\ZZ^n,\\Sp) \\period\n    \\end{tikzcd}\n  \\end{equation*}\n  Here, on the right-hand sides we regard $ \\ZZ^n $ as a discrete topological space and as a discrete category.\n  Moreover, this equivalence is symmetric monoidal where the left-hand side is given the usual tensor product of quasicoherent sheaves and the right-hand side is given the convolution product.\n\\end{theorem}\n```\n\n+ When you refer back to theorems, equations, etc. use the [`cleveref`](https://ctan.org/pkg/cleveref?lang=en) package. That way, the environment name will be included and it will be hyperlinked properly. For example, you'd refer to the theorem with label `prop:compatibility_with_Fourier_transform` by typing `\\Cref{prop:compatibility_with_Fourier_transform}`. Here is a good example of this:\n```\nOne might notice that in order to make the Fourier transform identification in \\Cref{prop:compatibility_with_Fourier_transform}, we really need to choose an isomorphism $ T \\equivalent (\\GGm)^{\\cross n} $.\n```\nSo you don't need to write the word Proposition or anything—LaTeX takes care of it.\n\n### Equations\nPlease don't use the old `$$ … $$` environment for out-of-line equations (see [here](https://tex.stackexchange.com/questions/503/why-is-preferable-to) for why). \nInstead, use the `equation*` or `equation` environments for single-line equations, and the `align*` or `align` environments for multi-line equations\n\n### Macros\nFor symbols, etc. that are used a lot, please use [macros](https://en.wikibooks.org/wiki/LaTeX/Macros)! For example, instead of writing `\\mathbf{R}` every time, just write `\\RR`.\nI already have a standard collection in place in `standard_macros.sty`.\nYou can look there for already existing things.\nIf you want to add a new macro, please feel free to do so, but add it to `document_macros.sty` (and not in the main document or  `standard_macros.sty`).\n\n### Commutative diagrams\nUse the [`tikzcd`](https://ctan.math.washington.edu/tex-archive/graphics/pgf/contrib/tikz-cd/tikz-cd-doc.pdf) package for diagrams. \nIf you have trouble typing them, [quiver](https://q.uiver.app/) is a nice visual interface—you can just copy the code from there.\n\n### Figures\nEspecially in the section on toric geometry, there are a lot of hand-drawn figures in the lecture notes. \nPlease include these in the typed notes by taking a screenshot and saving it as a `pdf` (LaTeX has issues with `jpeg` and other formats), adding the `pdf` to the `figures` folder, and then using the code\n```\n  \\begin{figure}[!h]\n        \\centering\n        \\includegraphics[width=\\linewidth]{figures/figure_name.pdf}\n        \\caption{A caption}\n        \\label{fig:figure_label}\n    \\end{figure}\n```\nYou can also modify the width of the figure to look nicer by replacing `width=\\linewidth` by `width=0.6\\linewidth` or however wide you want it to be.\nTry to name the figures something indicative (and unique).\n\nIdeally, I would like to make nice versions of all of the images in Adobe Illustrator (like I did for Lecture 2). \nIf you also want to make some nice versions, let me know!",
+  "source": {
+    "url": "https://github.com/peterjhaine/math_614-spring_2026/blob/main/README.md",
+    "repository": "peterjhaine/math_614-spring_2026",
+    "path": "README.md",
+    "ref": "main",
+    "blob_sha": "8d1b135c5a25874a48236c94df5bdd51c90ad244",
+    "local_reference": "reference/course-readme.md",
+    "local_reference_sha256": "8456f68f1a626e6e6aa4bfe8d221f59a1ad591678612de85d921c95c143c5f1e"
+  },
+  "source_corrections": [
+    "Added the missing article in the description of Morelli’s homomorphism.",
+    "Corrected the grammar of the sentence describing the course goal, preserving its mathematical content.",
+    "Corrected “Toric geomerty” to “Toric geometry”.",
+    "Used the current classroom KAP 427 and omitted the struck-through former room KAP 265.",
+    "Corrected “occassionally” to “occasionally” in the meeting-time note.",
+    "Updated internal README anchors to the course-page lecture and note-guideline sections.",
+    "Removed the stray terminal comma in Lecture 19’s reading list.",
+    "Corrected Lecture 21’s Kerodon label to Tag 04KE to match its existing URL (Large ∞-Categories).",
+    "Removed a duplicated comma in Lecture 30’s reading list.",
+    "Added the missing space in “B. Fang”.",
+    "Rejoined the broken word “Wissenschaften” in the Kashiwara–Schapira reference.",
+    "Added the missing comma after E. Riehl’s name.",
+    "Corrected Volpe’s DOI to 10.1112/topo.70050, verified against the publisher’s article page.",
+    "Corrected “thorem” to “theorem” in the note-typing guidelines.",
+    "Corrected “tranform” to “transform” in the LaTeX example.",
+    "Corrected “secion” to “section” in the figures guidelines.",
+    "Changed the figure example’s extension from .jpeg to .pdf to match the adjacent instructions."
+  ],
+  "repository": "peterjhaine/math_614-spring_2026",
+  "branch": "main",
+  "notes_directory": "lecture_notes"
+}

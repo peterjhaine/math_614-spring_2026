@@ -1,5 +1,7 @@
 # Math 614, Spring 2026: Mirror symmetry for toric varieties
 
+[Course website](https://peterjhaine.github.io/math_614-spring_2026/) · [How to upload notes and reuse this template](AUTOMATION.md)
+
 ## Course description
 Let $X$ be an $n$-dimensional smooth projective toric variety over the complex numbers. 
 In the 90s, Morelli [M] showed that there is injective homomorphism from the Grothendieck group of torus-equivariant vector bundles on $X$ into constructible functions $\mathbf{R}^n \to \mathbf{Z}$. 
@@ -60,43 +62,45 @@ _The topics of the lectures that haven't yet been given are tentative._
 [**Zoom link for any online lectures**](https://usc.zoom.us/j/98589530508?pwd=hVHu7e5haipMekaYUBw4OSD4SLEsRC.1)
 
 
-|   \#    |   Day  | Date  | Lecture title | References | Scribe |
-| :----:  | :----: | :---  |    :----:      | :----      | :----      |
-|   1     |   M    | 1/12  | Overview <br> [Notes](lecture_notes/01-12-2026.pdf), [Recording](https://youtu.be/Vln_P_1s9Fo)  |  [BH, [§1](https://arxiv.org/pdf/2501.06649#section.1)]          | Peter |
-|   2     |   W    | 1/14  | Toric geometry I: <br> Monoid algebras & cones <br> [Notes](lecture_notes/01-14-2026.pdf), [Recording](https://youtu.be/MfMJuqZ23XA)    |  [F, Chapter 1]          | Peter |
-|         |   M    | 1/19   |  **MLK Day** <br> No Lecture    |           |    |
-|   3     |   W    | 1/21  | Toric geometry II: <br> Fans & toric schemes <br> [Notes](lecture_notes/01-21-2026.pdf), [Recording](https://youtu.be/70ivBuZpZUs)    |  [F, Chapter 1]          | Baran   |
-|   4     |   M    | 1/26  | Toric geometry III: <br> Results from convex geometry <br> [Notes](lecture_notes/01-26-2026.pdf), [Recording](https://youtu.be/lZkx98dk_NM)   | [F, Chapter 1]          | Jiayi   |
-|   5     |   W    | 1/28  | Toric geometry IV: <br> Functoriality & smoothness <br> [Notes](lecture_notes/01-28-2026.pdf), [Recording](https://youtu.be/S2f9Zr6V-oo) |   [F, §2.1]        | Michael |
-|   6     |   M    | 2/2   | Toric geometry V: <br> Properness & polytopes <br> [Notes](lecture_notes/02-02-2026.pdf), [Recording](https://youtu.be/MO99ZampdQA)   | [F, §§1.5, 2.4]          | Yahya   |
-|   7     |   W    | 2/4   |  Toric geometry VI: <br> Torus-equivariant divisors & polytopes <br> [Notes](lecture_notes/02-04-2026.pdf), [Recording](https://youtu.be/ibrvIcWAogo)    | [F, §3.4]          | Yash    |
-|         |   M    | 2/9   | **No Lecture**     |           |    |
-|   8     |   W    | 2/11   | Introduction to ∞-categories I <br> [Notes](lecture_notes/02-11-2026.pdf), [Recording](https://youtu.be/mSTgGZuNNW8)     |     [C, Chapter 1]      | Yijie   |
-|         |   M    | 2/16  | **Presidents' Day** <br> No Lecture    |           |    |
-|   9     |   W    | 2/18  | Introduction to ∞-categories II <br> [Notes](lecture_notes/02-18-2026.pdf), [Recording](https://youtu.be/iAT_rQZ6GHg)   |     [C, Chapter 1]      | Baran   |
-|   10    |   M    | 2/23  | More on higher categories and (commutative) monoids <br> [Notes](lecture_notes/02-23-2026.pdf), [Recording](https://youtu.be/jMFlpmDazZg)    |  [C, Chapter 4]         | Jiayi   |
-|   11    |   W    | 2/25  | Spectra I <br> [Notes](lecture_notes/02-25-2026.pdf), [Recording](https://youtu.be/tcZ4L0TwKeQ)     | [C, Chapter 3]          | Michael |
-|   12    |   W    | 3/4   | Spectra II <br> [Notes](lecture_notes/03-04-2026.pdf), [Recording](https://youtu.be/tbjHwgT0nhQ)    | [C, Chapter 3]          | Yahya   |
-|   13    |   F    | 3/6   | Spectra III/Review of the functor of points <br> [Notes](lecture_notes/03-06-2026.pdf), [Recording](https://youtu.be/QtdX0pZdpFA)   | [C, §§16.2–16.3; H, §§2.7 & 7.1]          | Yash    |
-|   14    |   M    | 3/9   | More on the functor of points <br> [Notes](lecture_notes/03-09-2026.pdf), [Recording](https://youtu.be/L1azQ64I5vs)    |  [H, §4]         | Yijie   |
-|   15    |   W    | 3/11  | Spectral algebraic geometry I <br> [Notes](lecture_notes/03-11-2026.pdf), [Recording](https://youtu.be/v5FIxrDYN_o)   | [C, §5.1]          | Baran   |
-|   16    |   F    | 3/13  | Spectral algebraic geometry II <br> [Notes](lecture_notes/03-13-2026.pdf), [Recording](https://youtu.be/hby9xqlOMe0)    | [HTT, [§6.5.4](https://www.math.ias.edu/~lurie/papers/HTT.pdf#subsection.6.5.4)]        | Jiayi   |
-|         |   M    | 3/16  |  **Spring Break** <br> No Lecture    |           |    |
-|         |   W    | 3/18  |  **Spring Break** <br> No Lecture    |           |    |
-|   17    |   M    | 3/23  | Starting the proof of toric mirror symmetry <br> [Notes](lecture_notes/03-23-2026.pdf), [Recording](https://youtu.be/68bQHOEq3O0)   | [BH, §§[1.2](https://arxiv.org/pdf/2501.06649#subsection.1.2) & [2](https://arxiv.org/pdf/2501.06649#section.2)], and for idempotent algebras see [CSY, [§5.1](https://arxiv.org/pdf/2007.13089#subsection.5.1); HA, [§4.8.2](https://www.math.ias.edu/~lurie/papers/HA.pdf#subsection.4.8.2)]         | Michael |
-|   18    |   W    | 3/25  | Quasicoherent sheaves on affine toric stacks I <br> [Notes](lecture_notes/03-25-2026.pdf), [Recording](https://youtu.be/CZ63xk6luy0)     | [BH, [§3](https://arxiv.org/pdf/2501.06649#section.3)]          | Yahya   |
-|   19    |   M    | 3/30  | Quasicoherent sheaves on affine toric stacks II <br> [Notes](lecture_notes/03-30-2026.pdf), [Recording](https://youtu.be/pVBzlK-NWOk)    | [BH, [§3](https://arxiv.org/pdf/2501.06649#section.3)], split simplicial objects [Kerodon, [Tag 04S6](https://kerodon.net/tag/04S6)], (co)monadic descent [HA, [§4.7.5](https://www.math.ias.edu/~lurie/papers/HA.pdf#subsection.4.7.5)],           | Yash    |
-|   20    |   W    | 4/1   | Quasicoherent sheaves on affine toric stacks III <br> [Notes](lecture_notes/04-01-2026.pdf), [Recording](https://youtu.be/dmvmiDMSzVQ)    | [BH, [§3.3](https://arxiv.org/pdf/2501.06649#subsection.3.3)], monads [HA; [§4.7](https://www.math.ias.edu/~lurie/papers/HA.pdf#section.4.7); R, [Chapter 5](https://emilyriehl.github.io/files/context.pdf#chapter.5)]          | Yijie   |
-|   21    |   W    | 4/8   | Presentability & the six functors <br> [Notes](lecture_notes/04-08-2026.pdf), [Recording](https://youtu.be/aCQ59eD5j9c)  | [Kerodon, [Tag 04S6](https://kerodon.net/tag/04KE)]    | Baran   |
-|   22    |   F    | 4/10  | The six functors & convolution products <br> [Notes](lecture_notes/04-10-2026.pdf), [Recording](https://youtu.be/DxH2mI3SmsE)  | six functors [HM; V], convolution products [BH, [§4.1](https://arxiv.org/pdf/2501.06649#subsection.4.1)]           | Jiayi   |
-|   23    |   M    | 4/13  | From the combinatorial model to constructible sheaves <br> [Notes](lecture_notes/04-13-2026.pdf), [Recording](https://youtu.be/Li8EP0Sdv5A)  |  [BH, §§[4.1](https://arxiv.org/pdf/2501.06649#subsection.4.1)–[4.3](https://arxiv.org/pdf/2501.06649#subsection.4.3)], recognition criterion for locally constant sheaves [[HPT1](https://arxiv.org/abs/2010.06473)]         | Michael |
-|   24    |   W    | 4/15  | Descent for idempotent algebras <br> [Notes](lecture_notes/04-15-2026.pdf), [Recording](https://youtu.be/MZ8WnH0zu2M)     |  idempotent algebras [[C-AdRC8](https://www.ihes.fr/~dustin/files/AlgebraicDeRham/Lec8.pdf)], [BH, [§4.5](https://arxiv.org/pdf/2501.06649#subsection.4.5)]         | Yahya   |
-|   25    |   M    | 4/20  | Towards full faithfulness of $\kappa_{\Sigma}$ <br> [Notes](lecture_notes/04-20-2026.pdf), [Recording](https://youtu.be/MIn7xseIPJw)  | [BH, [§4.5](https://arxiv.org/pdf/2501.06649#subsection.4.5)], limits of fully faithful functors [HSR, [Proposition 2.1](https://arxiv.org/pdf/2503.03916#equation.2.1)]          | Yash    |
-|   26    |   W    | 4/22  | Compact generators for spectral presheaves & the FLTZ stratification <br> [Notes](lecture_notes/04-22-2026.pdf), [Recording](https://youtu.be/weyovOuR4Bc) | compact generators for spectral presheaves [Rot, [§2.2](https://www.math.ias.edu/~lurie/papers/Waldhaus.pdf#page=9)], the FLTZ stratification [BH, [§4.4](https://arxiv.org/pdf/2501.06649#subsection.4.4)]          | Yijie   |
-|   27    |   M    | 4/27  | Exodromy & finishing the proof that $\kappa_{\Sigma}$ is fully faithful <br> [Notes](lecture_notes/04-27-2026.pdf), [Recording](https://youtu.be/aHzylRZBLIw) | [BH, [§4.4](https://arxiv.org/pdf/2501.06649#subsection.4.4)], baby case of exodromy [CJ, [Theorem 3.4](https://arxiv.org/pdf/2108.01924#theorem.3.4)], exodromy in general [[HPT2](https://arxiv.org/abs/2401.12825)]          | Michael |
-|   28    |   W    | 4/29  | Statement of the microlocal characterization of the image of $\kappa_{\Sigma}$ <br> [Notes](lecture_notes/04-29-2026.pdf), [Recording](https://youtu.be/ZMbDf1mqWOI)  | [BH, [§5](https://arxiv.org/pdf/2501.06649#section.5)], microsupport [KS] | Baran/Yijie |
-|   29    |   M    | 5/04  | Sketch of the microlocal characterization of the image of $\kappa_{\Sigma}$ <br> [Notes](lecture_notes/05-04-2026.pdf), [Recording](https://youtu.be/ScBPwwI8AC4)  | [BH, §§[5.2](https://arxiv.org/pdf/2501.06649#subsection.5.2)–[5.3](https://arxiv.org/pdf/2501.06649#subsection.5.3)], orthogonal complements of subcategories [SAG, [§7.2.1](https://www.math.ias.edu/~lurie/papers/SAG-rootfile.pdf#subsection.7.2.1)]         | Baran/Yijie |
-|   30    |   F    | 5/08  | De-equivariantization <br> [Notes](lecture_notes/05-08-2026.pdf), [Recording](https://youtu.be/XTNZ2OdFe1M) | [BH, [§6.1](https://arxiv.org/pdf/2501.06649#subsection.6.1)], , perfect stacks [[BZFN](https://arxiv.org/abs/0805.0157); SAG, §§[9.4.3](https://www.math.ias.edu/~lurie/papers/SAG-rootfile.pdf#subsection.9.4.3)–[9.4.4](https://www.math.ias.edu/~lurie/papers/SAG-rootfile.pdf#subsection.9.4.4)]          | TBD |
+<!-- BEGIN LECTURE TABLE -->
+| No. | Day | Date | Lecture title | References | Scribe |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Mon | Jan 12 | Overview<br>[Notes](lecture_notes/01-12-2026.pdf), [Recording](https://youtu.be/Vln_P_1s9Fo) | [BH, [§1](https://arxiv.org/pdf/2501.06649#section.1)] | Peter |
+| 2 | Wed | Jan 14 | Toric geometry I: Monoid algebras & cones<br>[Notes](lecture_notes/01-14-2026.pdf), [Recording](https://youtu.be/MfMJuqZ23XA) | [F, Chapter 1] | Peter |
+|  | Mon | Jan 19 | **MLK Day** No Lecture |  |  |
+| 3 | Wed | Jan 21 | Toric geometry II: Fans & toric schemes<br>[Notes](lecture_notes/01-21-2026.pdf), [Recording](https://youtu.be/70ivBuZpZUs) | [F, Chapter 1] | Baran |
+| 4 | Mon | Jan 26 | Toric geometry III: Results from convex geometry<br>[Notes](lecture_notes/01-26-2026.pdf), [Recording](https://youtu.be/lZkx98dk_NM) | [F, Chapter 1] | Jiayi |
+| 5 | Wed | Jan 28 | Toric geometry IV: Functoriality & smoothness<br>[Notes](lecture_notes/01-28-2026.pdf), [Recording](https://youtu.be/S2f9Zr6V-oo) | [F, §2.1] | Michael |
+| 6 | Mon | Feb 2 | Toric geometry V: Properness & polytopes<br>[Notes](lecture_notes/02-02-2026.pdf), [Recording](https://youtu.be/MO99ZampdQA) | [F, §§1.5, 2.4] | Yahya |
+| 7 | Wed | Feb 4 | Toric geometry VI: Torus-equivariant divisors & polytopes<br>[Notes](lecture_notes/02-04-2026.pdf), [Recording](https://youtu.be/ibrvIcWAogo) | [F, §3.4] | Yash |
+|  | Mon | Feb 9 | **No Lecture** |  |  |
+| 8 | Wed | Feb 11 | Introduction to ∞-categories I<br>[Notes](lecture_notes/02-11-2026.pdf), [Recording](https://youtu.be/mSTgGZuNNW8) | [C, Chapter 1] | Yijie |
+|  | Mon | Feb 16 | **Presidents' Day** No Lecture |  |  |
+| 9 | Wed | Feb 18 | Introduction to ∞-categories II<br>[Notes](lecture_notes/02-18-2026.pdf), [Recording](https://youtu.be/iAT_rQZ6GHg) | [C, Chapter 1] | Baran |
+| 10 | Mon | Feb 23 | More on higher categories and (commutative) monoids<br>[Notes](lecture_notes/02-23-2026.pdf), [Recording](https://youtu.be/jMFlpmDazZg) | [C, Chapter 4] | Jiayi |
+| 11 | Wed | Feb 25 | Spectra I<br>[Notes](lecture_notes/02-25-2026.pdf), [Recording](https://youtu.be/tcZ4L0TwKeQ) | [C, Chapter 3] | Michael |
+| 12 | Wed | Mar 4 | Spectra II<br>[Notes](lecture_notes/03-04-2026.pdf), [Recording](https://youtu.be/tbjHwgT0nhQ) | [C, Chapter 3] | Yahya |
+| 13 | Fri | Mar 6 | Spectra III/Review of the functor of points<br>[Notes](lecture_notes/03-06-2026.pdf), [Recording](https://youtu.be/QtdX0pZdpFA) | [C, §§16.2–16.3; H, §§2.7 & 7.1] | Yash |
+| 14 | Mon | Mar 9 | More on the functor of points<br>[Notes](lecture_notes/03-09-2026.pdf), [Recording](https://youtu.be/L1azQ64I5vs) | [H, §4] | Yijie |
+| 15 | Wed | Mar 11 | Spectral algebraic geometry I<br>[Notes](lecture_notes/03-11-2026.pdf), [Recording](https://youtu.be/v5FIxrDYN_o) | [C, §5.1] | Baran |
+| 16 | Fri | Mar 13 | Spectral algebraic geometry II<br>[Notes](lecture_notes/03-13-2026.pdf), [Recording](https://youtu.be/hby9xqlOMe0) | [HTT, [§6.5.4](https://www.math.ias.edu/~lurie/papers/HTT.pdf#subsection.6.5.4)] | Jiayi |
+|  | Mon | Mar 16 | **Spring Break** No Lecture |  |  |
+|  | Wed | Mar 18 | **Spring Break** No Lecture |  |  |
+| 17 | Mon | Mar 23 | Starting the proof of toric mirror symmetry<br>[Notes](lecture_notes/03-23-2026.pdf), [Recording](https://youtu.be/68bQHOEq3O0) | [BH, §§[1.2](https://arxiv.org/pdf/2501.06649#subsection.1.2) & [2](https://arxiv.org/pdf/2501.06649#section.2)], and for idempotent algebras see [CSY, [§5.1](https://arxiv.org/pdf/2007.13089#subsection.5.1); HA, [§4.8.2](https://www.math.ias.edu/~lurie/papers/HA.pdf#subsection.4.8.2)] | Michael |
+| 18 | Wed | Mar 25 | Quasicoherent sheaves on affine toric stacks I<br>[Notes](lecture_notes/03-25-2026.pdf), [Recording](https://youtu.be/CZ63xk6luy0) | [BH, [§3](https://arxiv.org/pdf/2501.06649#section.3)] | Yahya |
+| 19 | Mon | Mar 30 | Quasicoherent sheaves on affine toric stacks II<br>[Notes](lecture_notes/03-30-2026.pdf), [Recording](https://youtu.be/pVBzlK-NWOk) | [BH, [§3](https://arxiv.org/pdf/2501.06649#section.3)], split simplicial objects [Kerodon, [Tag 04S6](https://kerodon.net/tag/04S6)], (co)monadic descent [HA, [§4.7.5](https://www.math.ias.edu/~lurie/papers/HA.pdf#subsection.4.7.5)] | Yash |
+| 20 | Wed | Apr 1 | Quasicoherent sheaves on affine toric stacks III<br>[Notes](lecture_notes/04-01-2026.pdf), [Recording](https://youtu.be/dmvmiDMSzVQ) | [BH, [§3.3](https://arxiv.org/pdf/2501.06649#subsection.3.3)], monads [HA; [§4.7](https://www.math.ias.edu/~lurie/papers/HA.pdf#section.4.7); R, [Chapter 5](https://emilyriehl.github.io/files/context.pdf#chapter.5)] | Yijie |
+| 21 | Wed | Apr 8 | Presentability & the six functors<br>[Notes](lecture_notes/04-08-2026.pdf), [Recording](https://youtu.be/aCQ59eD5j9c) | [Kerodon, [Tag 04KE](https://kerodon.net/tag/04KE)] | Baran |
+| 22 | Fri | Apr 10 | The six functors & convolution products<br>[Notes](lecture_notes/04-10-2026.pdf), [Recording](https://youtu.be/DxH2mI3SmsE) | six functors [HM; V], convolution products [BH, [§4.1](https://arxiv.org/pdf/2501.06649#subsection.4.1)] | Jiayi |
+| 23 | Mon | Apr 13 | From the combinatorial model to constructible sheaves<br>[Notes](lecture_notes/04-13-2026.pdf), [Recording](https://youtu.be/Li8EP0Sdv5A) | [BH, §§[4.1](https://arxiv.org/pdf/2501.06649#subsection.4.1)–[4.3](https://arxiv.org/pdf/2501.06649#subsection.4.3)], recognition criterion for locally constant sheaves [[HPT1](https://arxiv.org/abs/2010.06473)] | Michael |
+| 24 | Wed | Apr 15 | Descent for idempotent algebras<br>[Notes](lecture_notes/04-15-2026.pdf), [Recording](https://youtu.be/MZ8WnH0zu2M) | idempotent algebras [[C-AdRC8](https://www.ihes.fr/~dustin/files/AlgebraicDeRham/Lec8.pdf)], [BH, [§4.5](https://arxiv.org/pdf/2501.06649#subsection.4.5)] | Yahya |
+| 25 | Mon | Apr 20 | Towards full faithfulness of $\kappa_{\Sigma}$<br>[Notes](lecture_notes/04-20-2026.pdf), [Recording](https://youtu.be/MIn7xseIPJw) | [BH, [§4.5](https://arxiv.org/pdf/2501.06649#subsection.4.5)], limits of fully faithful functors [HSR, [Proposition 2.1](https://arxiv.org/pdf/2503.03916#equation.2.1)] | Yash |
+| 26 | Wed | Apr 22 | Compact generators for spectral presheaves & the FLTZ stratification<br>[Notes](lecture_notes/04-22-2026.pdf), [Recording](https://youtu.be/weyovOuR4Bc) | compact generators for spectral presheaves [Rot, [§2.2](https://www.math.ias.edu/~lurie/papers/Waldhaus.pdf#page=9)], the FLTZ stratification [BH, [§4.4](https://arxiv.org/pdf/2501.06649#subsection.4.4)] | Yijie |
+| 27 | Mon | Apr 27 | Exodromy & finishing the proof that $\kappa_{\Sigma}$ is fully faithful<br>[Notes](lecture_notes/04-27-2026.pdf), [Recording](https://youtu.be/aHzylRZBLIw) | [BH, [§4.4](https://arxiv.org/pdf/2501.06649#subsection.4.4)], baby case of exodromy [CJ, [Theorem 3.4](https://arxiv.org/pdf/2108.01924#theorem.3.4)], exodromy in general [[HPT2](https://arxiv.org/abs/2401.12825)] | Michael |
+| 28 | Wed | Apr 29 | Statement of the microlocal characterization of the image of $\kappa_{\Sigma}$<br>[Notes](lecture_notes/04-29-2026.pdf), [Recording](https://youtu.be/ZMbDf1mqWOI) | [BH, [§5](https://arxiv.org/pdf/2501.06649#section.5)], microsupport [KS] | Baran/Yijie |
+| 29 | Mon | May 4 | Sketch of the microlocal characterization of the image of $\kappa_{\Sigma}$<br>[Notes](lecture_notes/05-04-2026.pdf), [Recording](https://youtu.be/ScBPwwI8AC4) | [BH, §§[5.2](https://arxiv.org/pdf/2501.06649#subsection.5.2)–[5.3](https://arxiv.org/pdf/2501.06649#subsection.5.3)], orthogonal complements of subcategories [SAG, [§7.2.1](https://www.math.ias.edu/~lurie/papers/SAG-rootfile.pdf#subsection.7.2.1)] | Baran/Yijie |
+| 30 | Fri | May 8 | De-equivariantization<br>[Notes](lecture_notes/05-08-2026.pdf), [Recording](https://youtu.be/XTNZ2OdFe1M) | [BH, [§6.1](https://arxiv.org/pdf/2501.06649#subsection.6.1)], perfect stacks [[BZFN](https://arxiv.org/abs/0805.0157); SAG, §§[9.4.3](https://www.math.ias.edu/~lurie/papers/SAG-rootfile.pdf#subsection.9.4.3)–[9.4.4](https://www.math.ias.edu/~lurie/papers/SAG-rootfile.pdf#subsection.9.4.4)] | TBD |
+<!-- END LECTURE TABLE -->
 
 ## References
 
