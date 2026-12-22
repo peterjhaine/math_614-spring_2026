@@ -1,0 +1,111 @@
+name: Update course website
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: course-pages-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  check:
+    name: Check course build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the proposed changes
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13'
+      - name: Run tests
+        run: python -m unittest discover -s tests -v
+      - name: Build the README table and course page
+        run: python tools/build_course.py
+
+  publish:
+    name: Build current main and update the README
+    needs: check
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    outputs:
+      commit_sha: ${{ steps.readme.outputs.commit_sha }}
+    steps:
+      # A queued run may begin after another upload or README bot commit.
+      # Always build the current branch tip, not the triggering event's SHA.
+      - name: Check out current main
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13'
+      - name: Validate the exact source being published
+        run: python -m unittest discover -s tests -v
+      - name: Build the README table and course page
+        run: python tools/build_course.py
+      - name: Commit the README when it changes
+        id: readme
+        shell: bash
+        run: |
+          git add -- README.md
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Update lecture notes table'
+            # A concurrent edit must reject this push; never overwrite it.
+            git push origin HEAD:main
+          fi
+          echo "commit_sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - name: Upload the course website
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: _site
+
+  deploy:
+    name: Publish the course website
+    needs: publish
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out the built commit
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ needs.publish.outputs.commit_sha }}
+      # Enable GitHub Actions as the Pages source once in repository settings.
+      # The ordinary GITHUB_TOKEN cannot enable Pages automatically.
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+      - name: Reject a build superseded by another upload
+        env:
+          EXPECTED_SHA: ${{ needs.publish.outputs.commit_sha }}
+        shell: bash
+        run: |
+          git fetch --no-tags origin main
+          if [ "$(git rev-parse FETCH_HEAD)" != "$EXPECTED_SHA" ]; then
+            echo '::error::Main changed during this build. Its newer workflow run will publish the updated course.'
+            exit 1
+          fi
+      # Deploy this run's artifact directly: GITHUB_TOKEN commits do not start
+      # another push workflow or a branch-based GitHub Pages build.
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

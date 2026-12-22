@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Peter J. Haine">
+  <meta name="description" content="$meta_description">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0c1110">
+  <link href="https://peterjhaine.github.io/assets/favicon.ico" rel="icon" sizes="any">
+  <link href="https://peterjhaine.github.io/assets/favicon-32.png" rel="icon" sizes="32x32" type="image/png">
+  <link href="https://peterjhaine.github.io/assets/apple-touch-icon.png" rel="apple-touch-icon">
+  <title>$title — Peter Haine</title>
+  <link href="assets/site.css" rel="stylesheet">
+  <link href="assets/course.css" rel="stylesheet">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="course-page">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div aria-hidden="true" class="atmosphere"><div class="mist mist-a"></div><div class="mist mist-b"></div></div>
+  <main class="site-main" id="main-content" tabindex="-1">
+    <nav class="course-return" aria-label="Main website">
+      <a href="https://peterjhaine.github.io/" aria-label="Back to Peter Haine’s website"><span aria-hidden="true">←</span> Peter Haine</a>
+    </nav>
+    <header class="page-header course-header">
+      <h1>$title</h1>
+      <div class="course-meta"><p class="page-intro">$term · $institution_short</p><span class="course-number">$number</span></div>
+    </header>
+    <nav class="section-nav course-nav" aria-label="Course sections">
+      <a href="#overview">Overview</a><a href="#lectures">Lectures</a><a href="#assignments">Assignments</a><a href="#resources">References</a>
+    </nav>
+    <div class="course-information"><dl class="course-details">$details</dl></div>
+    <section class="course-section" id="overview" aria-labelledby="overview-title">
+      <h2 id="overview-title">Course description</h2>
+      <div class="course-description">$description $topics $prerequisites</div>
+    </section>
+    <section class="course-section" id="lectures" aria-labelledby="lectures-title">
+      <h2 id="lectures-title">Lecture schedule &amp; notes</h2>
+      $lecture_intro
+      $lecture_links
+      $lectures
+    </section>
+    <section class="course-section" id="assignments" aria-labelledby="assignments-title">
+      <h2 id="assignments-title">Assignments &amp; grading</h2>
+      <div class="course-description assignment-prose">$assignments $scribe_rotation</div>
+      <div class="course-description note-guidelines" id="note-guidelines">
+        <h3>Guidelines for typing the notes</h3>
+        $guidelines
+      </div>
+    </section>
+    <section class="course-section" id="resources" aria-labelledby="resources-title">
+      <h2 id="resources-title">References</h2>
+      <div class="resource-list">$resources</div>
+    </section>
+    <footer class="site-footer"><span>© Peter J. Haine</span>$course_source<a href="#main-content">Back to top</a></footer>
+  </main>
+  <script src="assets/site.js"></script>
+  <script src="assets/course.js"></script>
+</body>
+</html>
