@@ -456,10 +456,6 @@
       "label": "Git Repo for typed notes",
       "url": "https://github.com/peterjhaine/toric_mirror_symmetry_notes",
       "note": "Ask for repository access"
-    },
-    {
-      "label": "Online lectures · Zoom",
-      "url": "https://usc.zoom.us/j/98589530508?pwd=hVHu7e5haipMekaYUBw4OSD4SLEsRC.1"
     }
   ],
   "scribe_rotation": "Order that we'll cycle through for typing the notes (after the first two lectures): Baran, Jiayi, Michael, Yahya, Yash, Yijie.",

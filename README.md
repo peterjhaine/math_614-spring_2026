@@ -59,9 +59,6 @@ _The topics of the lectures that haven't yet been given are tentative._
 + [Git Repo for typed notes](https://github.com/peterjhaine/toric_mirror_symmetry_notes) (to get access, ask me)
 + Order that we'll cycle through for typing the notes (after the first two lectures): Baran, Jiayi, Michael, Yahya, Yash, Yijie.
 
-[**Zoom link for any online lectures**](https://usc.zoom.us/j/98589530508?pwd=hVHu7e5haipMekaYUBw4OSD4SLEsRC.1)
-
-
 <!-- BEGIN LECTURE TABLE -->
 | No. | Day | Date | Lecture title | References | Scribe |
 | --- | --- | --- | --- | --- | --- |
