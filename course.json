@@ -13,7 +13,7 @@
   "prerequisites": [],
   "shortcuts": [
     {
-      "label": "Typed notes · Overleaf",
+      "label": "Overleaf for typed notes",
       "url": "https://www.overleaf.com/read/kpkwrssmtzrm#f9bb46"
     },
     {
@@ -445,11 +445,15 @@
   "assignments_markdown": "### Lecture notes\nShortly after every lecture, [above](#lectures) I will post detailed handwritten notes for the lecture. The only work for this course will be to type up these notes in a class Overleaf/Git Repo. I'll likely edit them a bit after you type them.\n\nI'll type the notes for the first two lectures. \nIn the first week, we'll create a rotating schedule for typing up the notes. \nHere are the basic expectations:\n+ You should finish typing the lecture notes by the lecture one week later.\n  (So if you're typing up notes for Wednesday, 1/21, you should do so by Wednesday 1/28).\n+ You should do a nice job of typing the notes, formatting them in a style consistent with the previous notes (using the first two lectures as an example), checking for typos, filling small gaps, and adding references when it makes sense.\n+ Please try to format the LaTeX code nicely.\n  This makes editing easier.\n\n[Below](#note-guidelines) you can find detailed guidelines for typing up the notes.\n\n### Grading scheme\n100% typing up lecture notes.",
   "lecture_links": [
     {
-      "label": "Typed notes · Overleaf",
+      "label": "Typed notes",
+      "url": "assets/toric_mirror_symmetry_notes.pdf"
+    },
+    {
+      "label": "Overleaf for typed notes",
       "url": "https://www.overleaf.com/read/kpkwrssmtzrm#f9bb46"
     },
     {
-      "label": "Typed notes · GitHub",
+      "label": "Git Repo for typed notes",
       "url": "https://github.com/peterjhaine/toric_mirror_symmetry_notes",
       "note": "Ask for repository access"
     },
